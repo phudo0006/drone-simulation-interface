@@ -1,0 +1,30 @@
+# Maven
+/target/
+**/target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/
+
+# Java build output
+*.class
+
+# Local application credentials and configuration
+/Team1/configSaved/
+**/configSaved/
+**/config.properties
+
+# OS files
+.DS_Store
+Thumbs.db
