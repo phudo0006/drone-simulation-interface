@@ -38,6 +38,38 @@ Relevant source files include:
 - `src/main/java/com/team1/api/Pagination.java`
 - `src/main/java/com/team1/service/DroneService.java` (API retrieval and pagination integration; shared contribution is also documented in the source comments)
 
+
+## My Contribution
+
+**Nguyen Dinh Hoang Bach — Data & Logic Developer**
+
+My main responsibilities in this team project involved data management, business logic, and the integration of drone data into the dashboard. I also contributed to repository synchronization and merge conflict resolution during collaborative development.
+
+My contributions included:
+
+- **Data Model Development:** Worked on the drone-related model classes, including `Drone`, `DroneType`, `DroneDynamics`, and `DroneStatus`, to represent the information retrieved from the REST API.
+- **JSON Parsing:** Contributed to the `JsonParser` implementation to convert API responses into structured Java objects.
+- **Data Management:** Worked on `DroneDataManager` to manage retrieved drone and dynamics data, including pagination and data processing.
+- **Dashboard Metrics:** Implemented and extended `DashboardMetrics` to calculate dashboard statistics, including total, active, inactive, low-battery, and high-battery drone counts, as well as average and minimum/maximum speed and average battery level.
+- **Dashboard Functionality:** Contributed to `DashboardPanel`, including data refresh, search, battery filtering, and ascending sorting of displayed results.
+- **Dynamics Data Processing:** Investigated duplicate dynamics records and the retrieval of the latest dynamics for each drone. Due to the API's slow response when retrieving the complete dynamics dataset, the final implementation used the last API page based on observations of the available data.
+- **API Data Handling:** Addressed inconsistent status values returned by the API by using Jackson's `@JsonCreator` in `DroneStatus` to map `OF` to `OFF`.
+- **Repository and Version Control Management:** Helped synchronize the feature branch with the main branch, resolve merge conflicts, and integrate changes from other team members.
+
+Relevant source files include:
+
+- `src/main/java/com/team1/model/Drone.java`
+- `src/main/java/com/team1/model/DroneType.java`
+- `src/main/java/com/team1/model/DroneDynamics.java`
+- `src/main/java/com/team1/model/DroneStatus.java`
+- `src/main/java/com/team1/api/JsonParser.java`
+- `src/main/java/com/team1/api/Pagination.java`
+- `src/main/java/com/team1/service/DashboardMetrics.java`
+- `src/main/java/com/team1/service/DroneDataManager.java`
+- `src/main/java/com/team1/service/DroneService.java`
+- `src/main/java/com/team1/gui/DashboardPanel.java`
+
+
 ## Team Contributions
 
 | Member | Role | Responsibilities |
